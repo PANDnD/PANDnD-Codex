@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "dm": {
+      "type": "streamable-http",
+      "url": "https://dm.pandnd.ru/mcp/codex",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "provided",
+              "clientId": "pandnd"
+            }
+          }
+        }
+      }
+    }
+  }
+}

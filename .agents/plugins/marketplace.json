@@ -1,0 +1,19 @@
+{
+  "name": "pandnd",
+  "interface": {
+    "displayName": "PANDnD"
+  },
+  "plugins": [
+    {
+      "name": "pandnd",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Games"
+    }
+  ]
+}

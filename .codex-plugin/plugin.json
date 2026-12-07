@@ -1,0 +1,19 @@
+{
+  "name": "pandnd",
+  "description": "Движок D&D 5e на сервере: Codex ведёт кампанию как мастер, движок и кампании — на сервере PANDnD, вход логином и паролем. После установки — $setup, игра — $play.",
+  "author": {
+    "name": "PANDnD"
+  },
+  "repository": "https://github.com/PANDnD/PANDnD-Codex",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "PANDnD",
+        "shortDescription": "D&D 5e с движком на сервере",
+        "developerName": "PANDnD"
+      }
+    }
+  }
+}
